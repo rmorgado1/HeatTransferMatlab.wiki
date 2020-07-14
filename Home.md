@@ -9,4 +9,4 @@ Given a 2D thin plate in thermal equilibrium, develop the temperature profile of
 * Left and right side of the plate are kept at 20 Celsius degrees;
 * Initial condition of thermal equilibrium at 20 Celsius degrees;
 * Temperature profile of the bottom side described by T(x) = 20*(1+(x^3)*(40-x)), x (0,40);
-* No heat exchange at the top side of the plate.
+* No heat exchange between the top side of the plate and the surroundings.
