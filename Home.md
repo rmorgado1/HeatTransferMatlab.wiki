@@ -1,6 +1,6 @@
 # Welcome to my HeatTransferMatlab wiki!
 
-This repository is open for educational purposes only. If you are an engineering grad or undergrad student starting to use MATLAB or studying FEM, this is a good project to look at. Some advanced ploting features may be useful for your MATLAB project.
+This repository is open for educational purposes only. If you are an engineering grad or undergrad student starting to use MATLAB or studying FEM, this is a good project to look at. Some advanced plotting features may be useful for your MATLAB project.
 
 ## Problem statement
 Given a 2D thin plate in thermal equilibrium, develop the temperature profile of it using a FEM considering:
